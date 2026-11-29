@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.1](https://github.com/rnaji0/aIR/compare/v1.0.0...v1.0.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* add poll() for fds ([16289f1](https://github.com/rnaji0/aIR/commit/16289f1ce892cbbf9648cbe6a7ceee5743d5925c))
+* add poll() for fds ([edfaab8](https://github.com/rnaji0/aIR/commit/edfaab8dd1d227628aeb42783b12bdb04427aa7f))
+
 ## 1.0.0 (2026-10-25)
 
 
